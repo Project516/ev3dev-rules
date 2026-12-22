@@ -1,3 +1,11 @@
+ev3dev-rules (4) trixie; urgency=medium
+
+  * Give the EV3 speaker the device name that beep looks for. Since 1.4, beep
+    is not setuid root and only opens the PC speaker, so tones were silent for
+    normal users.
+
+ -- Project516 <138796702+Project516@users.noreply.github.com>  Tue, 22 Dec 2026 01:47:36 -0000
+
 ev3dev-rules (3) trixie; urgency=medium
 
   * Target Debian trixie: debhelper compat 13, Standards-Version 4.7.2.
