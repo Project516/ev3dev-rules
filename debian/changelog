@@ -1,3 +1,10 @@
+ev3dev-rules (4+ev3dev1) trixie; urgency=medium
+
+  * Skip devices that already have their permissions, so that an image can set
+    all of them with one command first.
+
+ -- Project516 <138796702+Project516@users.noreply.github.com>  Fri, 25 Dec 2026 18:31:28 +0000
+
 ev3dev-rules (3) trixie; urgency=medium
 
   [ David Lechner ]
