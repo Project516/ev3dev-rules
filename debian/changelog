@@ -1,3 +1,20 @@
+ev3dev-rules (4+ev3dev2) trixie; urgency=medium
+
+  * Use ev3dev's release 4, which sets the permissions with a small program.
+
+ -- Project516 <138796702+Project516@users.noreply.github.com>  Sun, 27 Dec 2026 18:36:14 +0000
+
+ev3dev-rules (4) trixie; urgency=medium
+
+  [ Project516 ]
+  * Skip devices that already have their permissions.
+
+  [ David Lechner ]
+  * Use a small program to set the permissions. Starting find, chmod and
+    chown for each device took a few seconds at startup on the EV3.
+
+ -- David Lechner <david@lechnology.com>  Sun, 27 Dec 2026 12:26:48 -0600
+
 ev3dev-rules (4+ev3dev1) trixie; urgency=medium
 
   * Skip devices that already have their permissions, so that an image can set
