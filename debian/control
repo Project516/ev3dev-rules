@@ -10,7 +10,7 @@ Vcs-Git: https://github.com/ev3dev/ev3dev-rules.git
 Vcs-Browser: https://github.com/ev3dev/ev3dev-rules
 
 Package: ev3dev-rules
-Architecture: all
-Depends: ${misc:Depends}
+Architecture: linux-any
+Depends: ${misc:Depends}, ${shlibs:Depends}
 Description: Udev rules for ev3dev drivers
  Provides udev rules for setting permissions for the ev3dev driver stack.
