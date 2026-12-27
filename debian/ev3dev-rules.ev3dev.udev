@@ -6,6 +6,7 @@ SUBSYSTEM=="leds", DEVPATH=="*:brick-status", ACTION=="add|change", \
 # Set permissions so ev3dev group can control lego bus devices, ports, sensors and motors
 
 SUBSYSTEM=="lego|lego-port|lego-sensor|tacho-motor|servo-motor|dc-motor", ACTION=="add", \
+    TEST{0020}!="power/control", \
     RUN+="/usr/bin/find /sys$devpath -type f -exec /bin/chmod g+u {} + -exec /bin/chown :ev3dev {} +"
 
 # beep only looks for the PC speaker, so give the EV3 speaker that name too.
